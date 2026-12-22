@@ -6,6 +6,7 @@ export const Imagery: FC = () => {
   const { viewer } = useCesium();
   const [isFeatureSelected, setIsFeatureSelected] = useState<boolean>(false);
   useEffect(() => {
+    if (!viewer) return;
     const imageryProvider = new CesiumMVTImageryProvider({
       urlTemplate: "/sample_mvt/{z}/{x}/{y}.mvt",
       layerName: "layerName",

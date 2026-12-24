@@ -50,9 +50,14 @@
     "diff": "~8.0.2",
     "minimatch": "^3.1.2",
     "pbf": "3.2.1",
-    "semver": "~7.7.4"
+    "semver": "^7.8.6"
   },
   "resolutions": {
-    "protocol-buffers-schema": "3.6.1"
+    "protocol-buffers-schema": "3.6.1",
+    "**/@vue/language-core/minimatch": "^11.0.13",
+    "**/@microsoft/api-extractor/semver": "^7.8.6",
+    "**/@rushstack/node-core-library/semver": "^7.8.6",
+    "**/eslint-plugin-import-x": "4.20.3",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.13"
   }
 }
